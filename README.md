@@ -142,8 +142,8 @@ are in USD unless shown otherwise.
 
 | Plan | Hotspot commission | Per active PPPoE account | Minimum | Limits |
 |------|-------------------:|-------------------------:|--------:|--------|
-| **Starter** | 3% | $0.20 / month | none | 2 routers, 50 PPPoE accounts, the customer app |
-| **Growth** (most popular) | 2.5% | $0.15 / month | none | 5 routers, 400 PPPoE accounts, promotions in the customer app, custom team roles |
+| **Starter** | 2% | $0.20 / month | none | 2 routers, 50 PPPoE accounts, the customer app |
+| **Growth** (most popular) | 2% | $0.15 / month | none | 5 routers, 400 PPPoE accounts, promotions in the customer app, custom team roles |
 | **Scale** | 2% | $0.12 / month | $20 / month | 20 routers, 1,500 PPPoE accounts, your own portal domain, priority support |
 
 Every plan starts with a **14-day free trial**, counted from the day your first
